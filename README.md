@@ -1,8 +1,8 @@
-![CI](https://github.com/msalehi7412/air-quality-pipeline/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/Salehi-Masoud/air-quality-pipeline/actions/workflows/ci.yml/badge.svg)
 
 # 🌍 Air Quality Pipeline — Multi-City AQI Dashboard
 
-A modular Python project that **fetches, cleans, analyzes, and visualizes real-time air quality data**  
+A modular Python project that **fetches, cleans, analyzes, and visualizes hourly air quality data**  
 using the [Open-Meteo Air Quality API](https://open-meteo.com/).  
 Includes an automated workflow, reproducible data pipeline, and an interactive **Streamlit dashboard**.
 
@@ -17,7 +17,7 @@ This project automates the end-to-end process of **air-quality monitoring and vi
 - Cleans and processes raw data into daily means  
 - Generates pollutant trend visualizations and statistical summaries  
 - Builds a multi-city AQI dashboard for interactive comparison  
-- Automated **CI/CD testing pipeline** with GitHub Actions  
+- Automated **CI testing** with GitHub Actions  
 - Fully reproducible via command line or PowerShell scripts
 
 ---
@@ -49,7 +49,7 @@ air-quality-pipeline/
 
 ### 1️⃣ Clone the repository
 ```bash
-git clone https://github.com/msalehi7412/air-quality-pipeline.git
+git clone https://github.com/Salehi-Masoud/air-quality-pipeline.git
 cd air-quality-pipeline
 
 2️⃣ Create a virtual environment and install dependencies
@@ -90,7 +90,7 @@ Then open your browser at http://localhost:8501
 (If you don’t have this image yet, take a screenshot of your dashboard and save it as
 figures/demo_dashboard.png to display it here.)
 
-🧪 Testing (CI/CD)
+🧪 Testing (CI)
 
 This project uses Pytest for unit testing and GitHub Actions for continuous integration.
 
